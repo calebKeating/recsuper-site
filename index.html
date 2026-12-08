@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rec Super | Class Schedule and Hours</title>
+<style>
+  :root {
+    --chalk: #f5f3ee;
+    --ink: #172b4d;
+    --court: #e9d3ad;
+    --signal: #e4452b;
+    --line: #c9c2b3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--chalk);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+  }
+  header {
+    background: var(--ink);
+    color: var(--chalk);
+    padding: 56px 24px 48px;
+    border-bottom: 10px solid var(--signal);
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  h1 {
+    font-family: Impact, "Arial Narrow Bold", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: clamp(3rem, 11vw, 6.5rem);
+    line-height: 0.95;
+    margin: 0 0 16px;
+    letter-spacing: 0.01em;
+  }
+  header p { margin: 0; max-width: 34em; font-size: 1.15rem; }
+  main { padding: 40px 24px 64px; }
+  h2 {
+    font-family: Impact, "Arial Narrow Bold", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 2rem;
+    margin: 48px 0 12px;
+  }
+  h2:first-child { margin-top: 0; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { background: var(--court); font-family: Arial, sans-serif; font-size: 0.95rem; }
+  td:first-child { font-weight: 700; white-space: nowrap; }
+  .hours { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .hours div { border-left: 6px solid var(--signal); padding: 4px 0 4px 16px; background: #fff; }
+  .hours h3 { margin: 0; font-size: 1.1rem; }
+  .hours p { margin: 2px 0 0; }
+  a { color: var(--signal); }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  footer { padding: 24px; text-align: center; border-top: 1px solid var(--line); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Rec Super</h1>
+    <p>Find your class, check your gym's hours, and get in touch. Everything members ask us most is on this page.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Weekly class schedule</h2>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr><th>Class</th><th>Days</th><th>Time</th><th>Location</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Morning Spin</td><td>Mon, Wed, Fri</td><td>6:00 AM</td><td>Location 1</td></tr>
+        <tr><td>Strength Basics</td><td>Tue, Thu</td><td>12:00 PM</td><td>Location 1</td></tr>
+        <tr><td>Yoga Flow</td><td>Mon, Thu</td><td>5:30 PM</td><td>Location 2</td></tr>
+        <tr><td>Boxing Conditioning</td><td>Tue, Fri</td><td>6:30 PM</td><td>Location 2</td></tr>
+        <tr><td>Weekend Open Court</td><td>Sat, Sun</td><td>9:00 AM</td><td>Location 1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Gym hours</h2>
+  <div class="hours">
+    <div>
+      <h3>Location 1</h3>
+      <p>Mon to Fri: 5:00 AM to 10:00 PM<br>Sat and Sun: 7:00 AM to 8:00 PM</p>
+    </div>
+    <div>
+      <h3>Location 2</h3>
+      <p>Mon to Fri: 5:30 AM to 9:00 PM<br>Sat and Sun: 8:00 AM to 6:00 PM</p>
+    </div>
+  </div>
+
+  <h2>Contact us</h2>
+  <p>Questions about memberships, billing, or classes? Call the front desk at (555) 555-0123 or email <a href="mailto:info@recsuper.example">info@recsuper.example</a>.</p>
+</main>
+
+<footer>
+  &copy; 2026 Rec Super. Class times and hours are examples for a class project.
+</footer>
+</body>
+</html>
